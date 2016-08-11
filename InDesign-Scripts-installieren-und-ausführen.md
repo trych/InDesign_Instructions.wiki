@@ -26,7 +26,7 @@ Dazu zunächst unter dem Menü `Bearbeiten` das Untermenü `Tastaturbefehle...` 
 
 ![Tastaturbefehle öffnen](images/DE_KeyboardShortcuts_Open.jpg)
 
-Im geöffneten Fenster dann den Produktbereich zu `Skripte` wechseln, dort das entsprechende Script aussuchen und anwählen. Nach einem Klick in das Feld `Neuer Tastaturbefehl` kann durch Eingabe eines Tastaturbefehls ein neues Tastaturkürzel festgelegt werden. Falls der Befehl in InDesign schon vergeben wird, wird eine Warnung angezeigt, da der InDesign-Befehl ersetzt werden würde. Es empfiehlt sich daher einen noch nicht vergebenen Tastaturbefehl zu verwenden, wie im gezeigten Screenshot <kbd>Alt</kbd> + <kbd>Ä</kbd>. Auch Kombinationen wie <kbd>Cmd</kbd> + <kbd>Alt</kbd> + <kbd>Ä</kbd> sind möglich.
+Im geöffneten Fenster dann den Produktbereich zu `Skripte` wechseln, dort das entsprechende Script aussuchen und anwählen. Nach einem Klick in das Feld `Neuer Tastaturbefehl` kann durch Eingabe eines Tastaturbefehls ein neues Tastaturkürzel festgelegt werden. Falls der Befehl in InDesign schon vergeben wird, wird eine Warnung angezeigt, da der InDesign-Befehl ersetzt werden würde. Es empfiehlt sich daher einen noch nicht vergebenen Tastaturbefehl zu verwenden, wie im gezeigten Screenshot <kbd>⌥</kbd> + <kbd>Ä</kbd>. Auch Kombinationen wie <kbd>⌘</kbd> + <kbd>⌥</kbd> + <kbd>Ä</kbd> sind möglich.
 
 ![Tastaturbefehl anlegen](images/DE_KeyboardShortcuts_Menu.jpg)
 
