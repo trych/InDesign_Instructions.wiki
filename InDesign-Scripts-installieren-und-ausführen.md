@@ -20,7 +20,7 @@ Hat man keine einzelne Script-Datei, sondern einen Ordner mit mehreren Scripts o
 Mit einem Doppelklick auf das Script in der `Skript`-Palette wird das Script ausgeführt.
 
 
-##3) Script per Tastaturkürzel ausführen (optional)
+##3) Script per Tastaturkürzel ausführen [optional]
 Wird das Script häufig eingesetzt, lohnt es sich ein Tastaturkürzel dafür einzurichten.
 Dazu zunächst unter dem Menü `Bearbeiten` das Untermenü `Tastaturbefehle...` ausführen.
 
