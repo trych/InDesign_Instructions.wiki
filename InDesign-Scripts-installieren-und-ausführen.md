@@ -1,6 +1,6 @@
 InDesign-Scripts haben entweder die Dateiformate **.js**, **.jsx** oder **.jsxbin**.
 
-##1) Ablegen des Scripts im `Scripts Panel`-Ordner
+## 1) Ablegen des Scripts im `Scripts Panel`-Ordner
 Das Script sollte im dafür vorgesehenen `Scripts Panel`-Ordner abgelegt werden, damit es direkt in InDesign ausgeführt werden kann.
 Diesen Ordner erreicht man am besten über die `Skripte`-Palette in InDesign:
 
@@ -16,11 +16,11 @@ Hat man keine einzelne Script-Datei, sondern einen Ordner mit mehreren Scripts o
 ![Script-Ordner in der Skript-Palette](images/DE_ScriptPalette_Folder.jpg)
 
 
-##2) Ausführen des Scripts
+## 2) Ausführen des Scripts
 Mit einem Doppelklick auf das Script in der `Skript`-Palette wird das Script ausgeführt.
 
 
-##3) Script per Tastaturkürzel ausführen [optional]
+## 3) Script per Tastaturkürzel ausführen [optional]
 Wird das Script häufig eingesetzt, lohnt es sich ein Tastaturkürzel dafür einzurichten.
 Dazu zunächst unter dem Menü `Bearbeiten` das Untermenü `Tastaturbefehle...` ausführen.
 
